@@ -5,6 +5,6 @@ Stray Trails is a game where you play as a lost cat called Whiskers that has fou
 #### 
 * The player can move left and right using A and D
 * The player can jump using W
-* There will be enemies and making contact with them will cause the player to take damage
+* There will be enemies and making contact with them will cause the player to take damage and will be telaported
 * If the player takes three hits of damage they will start again at the begining of that level
 * When the player makes contact with the mouse at the end of the level the will be transported to the next level
