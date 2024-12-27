@@ -13,4 +13,4 @@ Stray Trails is a game where you play as a lost cat called Whiskers that has fou
 * The player can pause by pressing escape
 * When the player makes contact with the mouse at the end of the level the will be transported to the next level until they complete the game
 ## Initial design
-![](https://imgur.com/a/sVAtDve)
+![Screenshot 2024-12-27 054517](https://github.com/user-attachments/assets/4b4a4f4c-78ea-4a3d-83b7-70b542db9547)
