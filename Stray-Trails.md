@@ -10,5 +10,5 @@ Stray Trails is a game where you play as a lost cat called Whiskers that has fou
 * There are spikes throughout the level you must avoid
 * There are 3 different levels each during sunrise, midday and sunset
 * There are balls of yarn to collect
-* The player can pause using escape
-* When the player makes contact with the mouse at the end of the level the will be transported to the next level untill they complete the game
+* The player can pause by pressing escape
+* When the player makes contact with the mouse at the end of the level the will be transported to the next level until they complete the game
