@@ -26,3 +26,9 @@ Options
 ![Screenshot 2024-12-27 071429](https://github.com/user-attachments/assets/8ff14b2e-33f9-4211-b292-ac342ab039ef)
 End Screen
 ![Screenshot 2024-12-27 071626](https://github.com/user-attachments/assets/21eb2c13-b7bb-4a0c-86fe-a069af36bd2c)
+## Evaluation
+####
+* One good point about my project is that it feels very responsive
+* A point of improvement would be making the collectable yarn give power ups
+* Another point of improvement would be making more levels where the player moves up
+* Another good point is the enemies ai works great
