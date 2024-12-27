@@ -12,3 +12,5 @@ Stray Trails is a game where you play as a lost cat called Whiskers that has fou
 * There are balls of yarn to collect
 * The player can pause by pressing escape
 * When the player makes contact with the mouse at the end of the level the will be transported to the next level until they complete the game
+## Initial design
+![](https://imgur.com/a/sVAtDve)
